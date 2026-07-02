@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #5B4037;
+  --color-brand-accent: #C2185B;
+  --color-brand-soft: #F8EDF0;
+  --color-brand-sand: #EADBD6;
+  --color-brand-brown-light: #B68A7A;
+  --color-brand-bg: #FBF4F1;
+  --color-brand-card: #FFFFFF;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+  background-color: var(--color-brand-bg);
+  color: #111111;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(194, 24, 91, 0.10), transparent 28rem),
+    radial-gradient(circle at top right, rgba(182, 138, 122, 0.16), transparent 24rem),
+    linear-gradient(180deg, #fff7f9 0%, #fbf4f1 48%, #ffffff 100%);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.line-clamp-1,
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-1 { -webkit-line-clamp: 1; }
+.line-clamp-2 { -webkit-line-clamp: 2; }
+
+.premium-tile::after {
+  content: "";
+  position: absolute;
+  inset: auto -40px -70px auto;
+  width: 180px;
+  height: 180px;
+  border-radius: 999px;
+  background: rgba(194, 24, 91, 0.12);
+  filter: blur(4px);
+  transition: transform 0.5s ease;
+}
+
+.premium-tile:hover::after {
+  transform: scale(1.35);
+}
+
+::selection {
+  background: #5B4037;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f4f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 999px;
+  border: 2px solid #f4f4f5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+
+/* Design system Lumina: rosa sofisticado + marrom claro */
+.lumina-focus:focus-visible {
+  outline: 3px solid rgba(194, 24, 91, 0.28);
+  outline-offset: 3px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(234, 219, 214, 0.85);
+  backdrop-filter: blur(18px);
+}
